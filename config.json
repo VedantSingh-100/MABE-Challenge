@@ -1,0 +1,64 @@
+{
+  "seed": 1337,
+  "debug": false,
+  "debug_n_videos": 10,
+  "debug_max_frames": 5000,
+  "debug_n_actions": null,
+  "rare_action_oversample": 3,
+  "features": {
+    "anchor_only": true,
+    "cache_dir": "features_cache"
+  },
+  "fold_loop_mode": "sequential",
+  "n_folds": 2,
+  "neg_sampling_caps": {
+    "max_ratio": 5,
+    "max_rows_solo": 300000,
+    "max_rows_pairs": 500000
+  },
+  "downsample_max_fps": 40,
+  "window_scales": [
+    16,
+    64,
+    256
+  ],
+  "candidate_pair_radius_bl_limits": [
+    1.5,
+    8.0
+  ],
+  "iou_threshold": 0.3,
+  "postproc_from_file": true,
+  "model_type": "lgbm",
+  "use_gpu": false,
+  "lgbm_params": {
+    "objective": "binary",
+    "num_leaves": 255,
+    "max_depth": 7,
+    "learning_rate": 0.05,
+    "n_estimators": 2000,
+    "early_stopping_rounds": 100,
+    "min_data_in_leaf": 50,
+    "verbosity": -1,
+    "min_gain_to_split": 0.01,
+    "min_sum_hessian_in_leaf": 0.1,
+    "colsample_bytree": 0.8,
+    "subsample": 0.8,
+    "subsample_freq": 5,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0,
+    "device": "cpu"
+  },
+  "save_models_incrementally": true,
+  "checkpoint_dir": "checkpoints",
+  "paths": {
+    "data_root": "/home/vhsingh/MABe_Mouse_Behavior_Detection/MABe_Challenge",
+    "output_root": "/home/vhsingh/MABe_Mouse_Behavior_Detection/MABe_Challenge",
+    "eda_root": "/home/vhsingh/MABe_Mouse_Behavior_Detection/MABe_Challenge/EDA_outputs_v08"
+  },
+  "dataset_info": {
+    "n_train_videos": 8789,
+    "n_test_videos": 1,
+    "n_actions": 37,
+    "n_folds": 5
+  }
+}

@@ -1,0 +1,116 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.manifest
+*.spec
+
+# Virtual Environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Data files (raw datasets)
+train_tracking/
+test_tracking/
+train_annotation/
+*.zip
+*.tar.gz
+*.rar
+
+# Large data files (intermediate/processed data)
+*.parquet
+oof_pairs.parquet
+oof_pairs_fold*.parquet
+oof_solo.parquet
+oof_solo_fold*.parquet
+
+# CSV files (keeping specific ones, ignoring generated ones)
+train.csv
+test.csv
+submission.csv
+bad_videos.csv
+cv_scores.csv
+sampling_caps_report_*.csv
+
+# Model artifacts and checkpoints
+checkpoints/
+models/
+features_cache/
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.h5
+*.hdf5
+*.ckpt
+*.weights
+*.npy
+*.npz
+
+# Logs and monitoring
+*.log
+*.pid
+logs/
+monitor.log
+training_output.log
+fast_run_full.log
+test_run_fast.log
+
+# Configuration artifacts (generated during training)
+manifest.json
+feature_meta.json
+thresholds.json
+device_validation.json
+action_is_social.json
+search_radius_by_action*.json
+
+# EDA outputs
+EDA_outputs_*/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# Shell scripts output
+*.sh.log
